@@ -16,6 +16,7 @@
          a=8
          b=12
          somar=a+b
+         print("A soma é:",somar)
          ```
 
          
