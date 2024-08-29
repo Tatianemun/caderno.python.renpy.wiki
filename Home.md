@@ -9,7 +9,7 @@
 
 * Como fazer as quatro operações no Prompt de Comando ou Windows PowerShell
 
-**Adição**
+* **Adição**
 
 Para fazer uma soma você vai colocar o seguinte código a=8 b=12 somar=a+b print("a soma é:",somar) Em seguida aperte enter e seu resultado irá aparecer;
 
