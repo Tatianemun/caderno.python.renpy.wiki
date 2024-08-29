@@ -51,7 +51,7 @@
 
          Em seguida, aperte o "play" que está do lado direito e seu resultado aparecerá, dessa maneira:
          ```
-         A mltiplicação é: 96
+         A multiplicação é: 96
          ```
          
 
