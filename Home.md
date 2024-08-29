@@ -38,6 +38,21 @@
          ```
          A subtração é: -4
          ```
+
+     * **Multiplicação**
+
+         Para fazer uma multiplicação, você irá colocar o seguinte código:
+         ```
+         a=8
+         b=12
+         mult=a+b
+         print("A mltiplicação é:",mult)
+         ```
+
+         Em seguida, aperte o "play" que está do lado direito e seu resultado aparecerá, dessa maneira:
+         ```
+         A mltiplicação é: -4
+         ```
          
 
  você vai colocar o seguinte código a=8 b=12 somar=a+b print("a soma é:",somar) Em seguida aperte enter e seu resultado irá aparecer;
