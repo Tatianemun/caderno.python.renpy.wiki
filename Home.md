@@ -8,7 +8,7 @@
 
 ## Como fazer as quatro operações no Prompt de Comando ou Windows PowerShell
 
-         * **Adição **
+     * **Adição **
 
          Para fazer uma adição, você irá colocar o seguinte código:
 
