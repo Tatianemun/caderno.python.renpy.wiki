@@ -11,7 +11,7 @@
 
      * **Adição**
 
-         Para fazer uma soma, você irá colocar o seguinte código:
+         Para fazer uma adição, você irá colocar o seguinte código:
          ```
          a=8
          b=12
@@ -22,6 +22,21 @@
          Em seguida, aperte o "play" que está do lado direito e seu resultado aparecerá, dessa maneira:
          ```
          A soma é: 20
+         ```
+
+     * **Subtração**
+
+         Para fazer uma subtração, você irá colocar o seguinte código:
+         ```
+         a=8
+         b=12
+         sub=a+b
+         print("A subtração é:",sub)
+         ```
+
+         Em seguida, aperte o "play" que está do lado direito e seu resultado aparecerá, dessa maneira:
+         ```
+         A subtração é: -4
          ```
          
 
