@@ -19,6 +19,10 @@
          print("A soma é:",somar)
          ```
 
+         Em seguida, aperte o "play" que está do lado direito e seu resultado aparecerá, dessa maneira:
+         ```
+         A soma é: 20
+         ```
          
 
  você vai colocar o seguinte código a=8 b=12 somar=a+b print("a soma é:",somar) Em seguida aperte enter e seu resultado irá aparecer;
@@ -27,4 +31,4 @@ Para fazer uma subtração você vai colocar o seguinte código a=8 b=12 sub=a-b
 
 Para fazer divisão você vai colocar o seguinte código a=8 b=12 div=a/b print("a dvisão é:",div) Em seguida aperte enter e seu resultado irá aparecer;
 
-Para fazer uma multiplicação você vai colocar o seguinte código a=8 b=12 mult=a*b print("a multiplicação é:",mult) Em seguida aperte enter e seu resultado irá aparecer;
+Para fazer uma multiplicação você vai colocar o seguinte código a=8 b=12 mult=a*b print("a multiplicação é:",mult) Em seguida aperte enter e seu resultado irá aparecer
