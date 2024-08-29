@@ -6,10 +6,9 @@
 
    Essa é a maneira básica de mostrar uma mensagem simples em ambos os ambientes. 
 
+## Como fazer as quatro operações no Prompt de Comando ou Windows PowerShell
 
-* **Como fazer as quatro operações no Prompt de Comando ou Windows PowerShell**
-
-     * **Adição**
+        * Adição 
 
          Para fazer uma adição, você irá colocar o seguinte código:
 
