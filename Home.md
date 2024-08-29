@@ -30,7 +30,7 @@
          ```
          a=8
          b=12
-         sub=a+b
+         sub=a-b
          print("A subtração é:",sub)
          ```
 
@@ -45,13 +45,13 @@
          ```
          a=8
          b=12
-         mult=a+b
+         mult=a*b
          print("A mltiplicação é:",mult)
          ```
 
          Em seguida, aperte o "play" que está do lado direito e seu resultado aparecerá, dessa maneira:
          ```
-         A mltiplicação é: -4
+         A mltiplicação é: 96
          ```
          
 
