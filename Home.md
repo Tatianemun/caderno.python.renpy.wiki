@@ -70,3 +70,49 @@
          ```
          A multiplicação é: 96
          ```
+
+
+# Atividade 2 - Python
+
+"""
+programadora: Tati Muniz
+
+programa para testar várias funções em python
+
+
+if 10>1:
+    print("Condição VERDADEIRA")
+else:
+    print("Condição FALSA")
+print("Fim do programa")
+
+x = str(3) # variavel tipo texto str
+y = int(3) # variavel tipo inteiro int
+z = float(3) # variavel do tipo Real ponto flutuante float
+
+print (x)
+print (y)
+print (z)
+
+print(type(x))
+print(type(y))
+print(type(z))
+
+frutas = ["banana","maçã","mamão"]
+a, b, c = frutas
+print(a)
+print(b)
+print(c)
+
+print(a, b, c)
+print(a + b + c)
+print("fim do programa")
+
+num1 = 5
+num2 = 6
+print(num1 + num2)
+
+texto1 = "5"
+texto2 = "6"
+print(texto1 + texto2)
+```
