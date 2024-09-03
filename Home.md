@@ -74,7 +74,7 @@
 
 # Atividade 2 - Python
 
-"""
+```
 programadora: Tati Muniz
 
 programa para testar várias funções em python
